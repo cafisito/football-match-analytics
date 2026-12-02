@@ -54,7 +54,7 @@ def log_event(match_date, opponent, half, minute, score_state, player, event_typ
 
 # --- 3. WEB INTERFACE ---
 st.set_page_config(page_title="FT Fulda II - Pro Tracker", layout="centered")
-st.title("⚽ FT Fulda II - Match Tracker v2")
+st.title("⚽ FT Fulda II - Match Tracker")
 
 # Sidebar: Match Setup & Live Timer Controls
 st.sidebar.header("Match Setup")
